@@ -1,0 +1,6 @@
+{
+  "name": "Study Astra",
+  "description": "Study Astra learning platform for live and recorded batches, subject folders, lecture videos, and study notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
